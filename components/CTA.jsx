@@ -1,0 +1,1 @@
+export default function CTA() { return <section className="w-full py-12 px-4 bg-red-600 text-white text-center"><h2 className="text-3xl md:text-4xl font-bold mb-4">Desafio 7 Dias - R$97</h2><p className="mb-6">Transforme sua vida. Bloqueio imediato — entrega 100% digital.</p></section>; }

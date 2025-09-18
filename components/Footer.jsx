@@ -1,0 +1,1 @@
+export default function Footer() { return <footer className="w-full py-8 bg-black text-gray-400 text-center text-sm px-4"><p>© 2025 Pare de Apostar. Todos os direitos reservados.</p></footer>; }
